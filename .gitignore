@@ -1,0 +1,6 @@
+# live recovery logs (the committed example lives in examples/)
+/dementia-log.md
+dementia-log.md
+!examples/dementia-log.md
+
+.DS_Store
